@@ -1,0 +1,951 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="NextWeb Software House — Premium web design, development, and digital marketing agency. We design, deploy, and grow your digital presence.">
+    <meta name="keywords" content="web design, web development, digital marketing, SEO, branding, software house">
+    <meta property="og:title" content="NextWeb — Design. Deploy. Grow.">
+    <meta property="og:description"
+        content="Premium software house specializing in web design, development, and digital marketing.">
+    <title>NextWeb — Design. Deploy. Grow.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="icon" type="image/x-icon" href="logo.png">
+  
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Cursor -->
+    <div id="cursor"></div>
+    <div id="cursor-ring"></div>
+
+    <!-- Background Effects -->
+    <div class="grid-bg" aria-hidden="true"></div>
+    <div class="grid-glow" aria-hidden="true"></div>
+
+    <!-- ═══════════════════════════════
+     NAVBAR
+═══════════════════════════════ -->
+    <nav role="navigation" aria-label="Main navigation">
+        <a class="nav-logo" onclick="navigate('home')" aria-label="NextWeb Home">
+            <span class="nav-logo-main">NEXT<span>WEB</span></span>
+            <span class="nav-logo-sub">Software House</span>
+        </a>
+        <div class="nav-links" role="list">
+            <a class="nav-link active" onclick="navigate('home')" role="listitem" aria-current="page">Home</a>
+            <a class="nav-link" onclick="navigate('services')" role="listitem">Services</a>
+            <a class="nav-link" onclick="navigate('portfolio')" role="listitem">Portfolio</a>
+            <a class="nav-link" onclick="navigate('about')" role="listitem">About</a>
+            <a class="nav-link" onclick="navigate('contact')" role="listitem">Contact</a>
+        </div>
+        <a class="nav-cta" onclick="navigate('contact')" aria-label="Start a project">
+            Start Project
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                aria-hidden="true">
+                <line x1="7" y1="17" x2="17" y2="7" />
+                <polyline points="7 7 17 7 17 17" />
+            </svg>
+        </a>
+        <button class="hamburger" onclick="toggleMenu()" aria-label="Toggle mobile menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" role="navigation" aria-label="Mobile navigation">
+        <a class="mobile-link active" onclick="navigate('home');toggleMenu()">Home</a>
+        <a class="mobile-link" onclick="navigate('services');toggleMenu()">Services</a>
+        <a class="mobile-link" onclick="navigate('portfolio');toggleMenu()">Portfolio</a>
+        <a class="mobile-link" onclick="navigate('about');toggleMenu()">About</a>
+        <a class="mobile-link" onclick="navigate('contact');toggleMenu()">Contact</a>
+    </div>
+
+    <!-- ═══════════════════════════════
+     HOME PAGE
+═══════════════════════════════ -->
+    <main>
+        <div id="page-home" class="page active" role="main">
+
+            <!-- Hero -->
+            <section class="hero" aria-label="Hero section">
+                <div class="hero-text">
+                    <div class="tag">✦ Available for Projects</div>
+                    <h1 class="hero-title display-text" aria-label="Design, Deployments, Grow">
+                        <span class="line"><span>Design</span></span>
+                        <span class="line"><span>Deploy&shy;ments</span></span>
+                        <span class="line"><span>Grow</span></span>
+                    </h1>
+                    <p class="hero-desc">We build premium digital experiences — from pixel-perfect design to scalable
+                        deployment. Your vision, our expertise.</p>
+                    <div class="hero-actions">
+                        <a class="btn btn-primary" onclick="navigate('contact')" aria-label="Start your project">
+                            Start a Project <span class="arrow">↗</span>
+                        </a>
+                        <a class="btn btn-outline" onclick="navigate('portfolio')" aria-label="View our portfolio">
+                            View Our Work
+                        </a>
+                    </div>
+                    <div class="hero-stats">
+                        <div>
+                            <div class="stat-num">50<span>+</span></div>
+                            <div class="stat-label">Projects Delivered</div>
+                        </div>
+                        <div>
+                            <div class="stat-num">98<span>%</span></div>
+                            <div class="stat-label">Client Satisfaction</div>
+                        </div>
+                        <div>
+                            <div class="stat-num">5<span>yr</span></div>
+                            <div class="stat-label">Industry Experience</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-img-wrap" aria-label="Digital services visualization" role="img">
+                        <div class="hero-img-inner">
+                            <div class="hero-chart-bar">
+                                <div class="bar-fill" style="height:70%"></div>
+                            </div>
+                            <div class="hero-chart-bar">
+                                <div class="bar-fill" style="height:90%"></div>
+                            </div>
+                            <div class="hero-chart-bar">
+                                <div class="bar-fill" style="height:55%"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-badge">
+                        <div class="badge-dot" aria-hidden="true"></div>
+                        <span class="badge-text">Currently taking new clients</span>
+                    </div>
+                    <div class="services-list" style="margin-top:36px">
+                        <div class="service-tag">Marketing Consult</div>
+                        <div class="service-tag">SEO / PPC</div>
+                        <div class="service-tag">Social Media</div>
+                        <div class="service-tag">GG / FB Ads</div>
+                        <div class="service-tag">Branding Identity</div>
+                        <div class="service-tag">Web Dev</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Marquee -->
+            <div class="marquee-section" aria-hidden="true">
+                <div class="marquee-track">
+                    <div class="marquee-item"><span class="marquee-dot"></span>WEB DESIGN</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>DEVELOPMENT</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>SEO & MARKETING</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>BRANDING</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>MOBILE APPS</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>E-COMMERCE</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>WEB DESIGN</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>DEVELOPMENT</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>SEO & MARKETING</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>BRANDING</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>MOBILE APPS</div>
+                    <div class="marquee-item"><span class="marquee-dot"></span>E-COMMERCE</div>
+                </div>
+            </div>
+
+            <!-- Process -->
+            <section class="section" aria-label="Our process">
+                <div class="container">
+                    <div class="tag">Our Process</div>
+                    <h2 class="section-title">How We <span class="highlight">Work</span></h2>
+                    <p class="section-subtitle">A proven 4-step framework to transform your idea into a live,
+                        high-performing digital product.</p>
+                    <div class="process-grid reveal">
+                        <div class="process-item">
+                            <div class="process-num">01</div>
+                            <h3>Discovery</h3>
+                            <p>Deep dive into your goals, audience, and market. We map the strategy before writing a
+                                single line of code.</p>
+                        </div>
+                        <div class="process-item">
+                            <div class="process-num">02</div>
+                            <h3>Design</h3>
+                            <p>Wireframes, prototypes, and pixel-perfect UI. Every interaction crafted with intention
+                                and user-first thinking.</p>
+                        </div>
+                        <div class="process-item">
+                            <div class="process-num">03</div>
+                            <h3>Develop</h3>
+                            <p>Production-grade code built for speed, scalability, and SEO. We build what browsers love
+                                and users remember.</p>
+                        </div>
+                        <div class="process-item">
+                            <div class="process-num">04</div>
+                            <h3>Deploy & Grow</h3>
+                            <p>Launch with confidence. Ongoing support, analytics, and marketing to grow your digital
+                                footprint.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Testimonials -->
+            <section class="section" style="padding-top:0" aria-label="Client testimonials">
+                <div class="container">
+                    <div class="tag">Testimonials</div>
+                    <h2 class="section-title">What Clients <span class="highlight">Say</span></h2>
+                    <div class="testimonial-grid">
+                        <div class="testimonial-card reveal">
+                            <div class="stars" aria-label="5 stars">★★★★★</div>
+                            <p>"NextWeb transformed our entire online presence. The attention to detail and quality of
+                                delivery was beyond expectations. Highly recommend to any serious business."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" style="background:var(--green)" aria-hidden="true">AH</div>
+                                <div>
+                                    <div class="author-name">Ahmed Hassan</div>
+                                    <div class="author-role">CEO, TechStart Lahore</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card reveal reveal-delay-1">
+                            <div class="stars" aria-label="5 stars">★★★★★</div>
+                            <p>"From branding to deployment, the entire team at NextWeb was professional, fast, and
+                                incredibly creative. Our conversion rate jumped 3x after the redesign."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" style="background:var(--purple)" aria-hidden="true">SR</div>
+                                <div>
+                                    <div class="author-name">Sara Rahim</div>
+                                    <div class="author-role">Founder, StyleBoutique.pk</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-card reveal reveal-delay-2">
+                            <div class="stars" aria-label="5 stars">★★★★★</div>
+                            <p>"Outstanding SEO work. We went from page 4 to page 1 on Google in under 90 days. The team
+                                is strategic, data-driven and genuinely invested in your growth."</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar" style="background:var(--blue)" aria-hidden="true">KM</div>
+                                <div>
+                                    <div class="author-name">Kamran Malik</div>
+                                    <div class="author-role">Director, ProFinance Solutions</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- CTA -->
+            <section class="section-sm" aria-label="Call to action">
+                <div class="container">
+                    <div class="cta-banner reveal">
+                        <h2>Ready to build something <em>great?</em></h2>
+                        <a class="btn btn-white" onclick="navigate('contact')">Let's Talk <span
+                                class="arrow">↗</span></a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ═══════════════════════════════
+     SERVICES PAGE
+═══════════════════════════════ -->
+        <div id="page-services" class="page" role="main">
+
+            <section class="services-hero" aria-label="Services hero">
+                <div class="tag">What We Offer</div>
+                <h1 class="display-text">Our <span class="highlight">Services</span></h1>
+                <p>End-to-end digital solutions built for performance, growth, and lasting brand impact.</p>
+                <a class="btn btn-primary" onclick="navigate('contact')">Get a Free Quote <span
+                        class="arrow">↗</span></a>
+            </section>
+            <div class="divider"></div>
+
+     
+<section class="section" aria-label="Services list">
+    <div class="container">
+        <div class="services-grid">
+
+            <!-- 01 -->
+            <div class="service-card reveal">
+                <div class="service-num">01</div>
+                <div class="card-icon"><i class="fa-solid fa-palette"></i></div>
+                <h3>UI/UX Design</h3>
+                <p>Pixel-perfect interfaces grounded in user research...</p>
+                <div class="service-features">
+                    <div class="service-feature">User Research & Personas</div>
+                    <div class="service-feature">Wireframing & Prototyping</div>
+                    <div class="service-feature">Design System Creation</div>
+                    <div class="service-feature">Usability Testing</div>
+                </div>
+                <div class="service-cta">Explore Service <span>→</span></div>
+            </div>
+
+            <!-- 02 -->
+            <div class="service-card reveal reveal-delay-1">
+                <div class="service-num">02</div>
+                <div class="card-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+                <h3>Web Development</h3>
+                <p>Fast, scalable, and secure web applications...</p>
+                <div class="service-features">
+                    <div class="service-feature">Next.js / React Apps</div>
+                    <div class="service-feature">E-Commerce Solutions</div>
+                    <div class="service-feature">API Integration & Backend</div>
+                    <div class="service-feature">Performance Optimization</div>
+                </div>
+                <div class="service-cta">Explore Service <span>→</span></div>
+            </div>
+
+            <!-- 03 -->
+            <div class="service-card reveal reveal-delay-2">
+                <div class="service-num">03</div>
+                <div class="card-icon">
+                    <i class="fa-solid fa-chart-line"></i>
+                </div>
+                <h3>SEO & PPC</h3>
+                <p>Data-driven search strategies...</p>
+                <div class="service-features">
+                    <div class="service-feature">Technical SEO Audit</div>
+                    <div class="service-feature">Content Strategy</div>
+                    <div class="service-feature">Google / Meta Ads</div>
+                    <div class="service-feature">Monthly Analytics Reports</div>
+                </div>
+                <div class="service-cta">Explore Service <span>→</span></div>
+            </div>
+
+            <!-- 04 -->
+            <div class="service-card reveal">
+                <div class="service-num">04</div>
+                <div class="card-icon">
+                    <i class="fa-solid fa-hashtag"></i>
+                </div>
+                <h3>Social Media Management</h3>
+                <p>Build a community and grow brand awareness...</p>
+                <div class="service-features">
+                    <div class="service-feature">Content Calendar Planning</div>
+                    <div class="service-feature">Graphic & Video Production</div>
+                    <div class="service-feature">Audience Growth Strategy</div>
+                    <div class="service-feature">Influencer Outreach</div>
+                </div>
+                <div class="service-cta">Explore Service <span>→</span></div>
+            </div>
+
+            <!-- 05 -->
+            <div class="service-card reveal reveal-delay-1">
+                <div class="service-num">05</div>
+                <div class="card-icon">
+                    <i class="fa-solid fa-pen-nib"></i>
+                </div>
+                <h3>Branding & Identity</h3>
+                <p>Distinctive brand identities...</p>
+                <div class="service-features">
+                    <div class="service-feature">Logo & Visual Identity</div>
+                    <div class="service-feature">Brand Guidelines</div>
+                    <div class="service-feature">Marketing Collateral</div>
+                    <div class="service-feature">Brand Strategy</div>
+                </div>
+                <div class="service-cta">Explore Service <span>→</span></div>
+            </div>
+
+            <!-- 06 -->
+            <div class="service-card reveal reveal-delay-2">
+                <div class="service-num">06</div>
+                <div class="card-icon">
+                    <i class="fa-solid fa-rocket"></i>
+                </div>
+                <h3>Marketing Consulting</h3>
+                <p>Strategic growth advisory...</p>
+                <div class="service-features">
+                    <div class="service-feature">Market Research</div>
+                    <div class="service-feature">Go-To-Market Strategy</div>
+                    <div class="service-feature">Funnel Optimization</div>
+                    <div class="service-feature">Growth Hacking</div>
+                </div>
+                <div class="service-cta">Explore Service <span>→</span></div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+            <!-- Pricing -->
+            <section class="section" style="padding-top:0" aria-label="Pricing plans">
+                <div class="container">
+                    <div class="tag">Transparent Pricing</div>
+                    <h2 class="section-title">Simple, <span class="highlight">Fair</span> Plans</h2>
+                    <p class="section-subtitle">No hidden fees. No surprises. Pick a plan that fits your stage and scale
+                        from there.</p>
+                    <div class="pricing-grid">
+                        <div class="pricing-card reveal">
+                            <div class="plan-name">Starter</div>
+                            <div class="plan-price">PKR 35K <span>/ project</span></div>
+                            <div class="plan-desc">Perfect for startups & small businesses ready to launch.</div>
+                            <div class="plan-features">
+                                <div class="plan-feature"><span class="check">✓</span> Landing Page Design</div>
+                                <div class="plan-feature"><span class="check">✓</span> Mobile Responsive</div>
+                                <div class="plan-feature"><span class="check">✓</span> Basic SEO Setup</div>
+                                <div class="plan-feature"><span class="check">✓</span> Contact Form</div>
+                                <div class="plan-feature"><span class="check">✓</span> 2 Revisions</div>
+                                <div class="plan-feature"><span class="cross">✗</span> Custom Animations</div>
+                                <div class="plan-feature"><span class="cross">✗</span> E-Commerce</div>
+                            </div>
+                            <a class="btn btn-outline" style="width:100%;justify-content:center"
+                                onclick="navigate('contact')">Get Started</a>
+                        </div>
+                        <div class="pricing-card featured reveal reveal-delay-1">
+                            <div class="plan-name">Growth</div>
+                            <div class="plan-price">PKR 75K <span>/ project</span></div>
+                            <div class="plan-desc">For growing businesses that want a serious web presence.</div>
+                            <div class="plan-features">
+                                <div class="plan-feature"><span class="check">✓</span> Full Multi-Page Website</div>
+                                <div class="plan-feature"><span class="check">✓</span> Advanced Animations</div>
+                                <div class="plan-feature"><span class="check">✓</span> SEO + Performance Opt.</div>
+                                <div class="plan-feature"><span class="check">✓</span> CMS Integration</div>
+                                <div class="plan-feature"><span class="check">✓</span> 5 Revisions</div>
+                                <div class="plan-feature"><span class="check">✓</span> 1 Month Support</div>
+                                <div class="plan-feature"><span class="cross">✗</span> Marketing Campaigns</div>
+                            </div>
+                            <a class="btn btn-primary" style="width:100%;justify-content:center"
+                                onclick="navigate('contact')">Most Popular <span class="arrow">↗</span></a>
+                        </div>
+                        <div class="pricing-card reveal reveal-delay-2">
+                            <div class="plan-name">Enterprise</div>
+                            <div class="plan-price">Custom</div>
+                            <div class="plan-desc">Full-service digital partnership for scaling companies.</div>
+                            <div class="plan-features">
+                                <div class="plan-feature"><span class="check">✓</span> Everything in Growth</div>
+                                <div class="plan-feature"><span class="check">✓</span> E-Commerce & Apps</div>
+                                <div class="plan-feature"><span class="check">✓</span> Marketing Campaigns</div>
+                                <div class="plan-feature"><span class="check">✓</span> Dedicated Account Manager</div>
+                                <div class="plan-feature"><span class="check">✓</span> Unlimited Revisions</div>
+                                <div class="plan-feature"><span class="check">✓</span> 6 Months Support</div>
+                                <div class="plan-feature"><span class="check">✓</span> Priority Response</div>
+                            </div>
+                            <a class="btn btn-outline" style="width:100%;justify-content:center"
+                                onclick="navigate('contact')">Contact Sales</a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ═══════════════════════════════
+     PORTFOLIO PAGE
+═══════════════════════════════ -->
+        <div id="page-portfolio" class="page" role="main">
+
+            <section class="portfolio-hero" aria-label="Portfolio">
+                <div class="container">
+                    <div class="tag">Our Work</div>
+                    <h1 class="display-text">Selected <span class="highlight">Projects</span></h1>
+                    <p style="color:var(--gray);font-size:1rem;max-width:500px;line-height:1.8;margin-top:12px">Real
+                        work for real clients. Every project is built with intention, performance, and business goals in
+                        mind.</p>
+                    <div class="portfolio-filters" role="list" aria-label="Portfolio filters">
+                        <button class="filter-btn active" role="listitem">All</button>
+                        <button class="filter-btn" role="listitem">Web Design</button>
+                        <button class="filter-btn" role="listitem">Development</button>
+                        <button class="filter-btn" role="listitem">Branding</button>
+                        <button class="filter-btn" role="listitem">Marketing</button>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section" style="padding-top:20px" aria-label="Portfolio grid">
+                <div class="container">
+                    <div class="portfolio-grid">
+                        <div class="portfolio-card reveal">
+                            <div class="portfolio-thumb">
+                                <div class="portfolio-thumb-inner"
+                                    style="background:linear-gradient(135deg,#0f3460,#533483)" aria-hidden="true">ECOM
+                                </div>
+                                <div class="portfolio-overlay" aria-hidden="true">
+                                    <a class="btn btn-primary" onclick="navigate('contact')">View Case Study ↗</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>LuxCart — Premium E-Commerce Platform</h3>
+                                <p>Full-stack Next.js e-commerce with Stripe payments, inventory CMS, and 99 Lighthouse
+                                    score.</p>
+                                <div class="portfolio-tags">
+                                    <span class="ptag">Next.js</span><span class="ptag">Stripe</span><span
+                                        class="ptag">Sanity CMS</span><span class="ptag">Tailwind</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card reveal reveal-delay-1">
+                            <div class="portfolio-thumb">
+                                <div class="portfolio-thumb-inner"
+                                    style="background:linear-gradient(135deg,#1a1a1a,#2d6a4f)" aria-hidden="true">AGRI
+                                </div>
+                                <div class="portfolio-overlay" aria-hidden="true">
+                                    <a class="btn btn-primary" onclick="navigate('contact')">View Case Study ↗</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>FarmLink — AgriTech SaaS Dashboard</h3>
+                                <p>Real-time analytics dashboard for agricultural supply chain tracking across Pakistan.
+                                </p>
+                                <div class="portfolio-tags">
+                                    <span class="ptag">React</span><span class="ptag">Node.js</span><span
+                                        class="ptag">Charts</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card reveal">
+                            <div class="portfolio-thumb">
+                                <div class="portfolio-thumb-inner"
+                                    style="background:linear-gradient(135deg,#2d1b69,#11998e)" aria-hidden="true">FIN
+                                </div>
+                                <div class="portfolio-overlay" aria-hidden="true">
+                                    <a class="btn btn-primary" onclick="navigate('contact')">View Case Study ↗</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>ProFinance — Financial Consultancy Site</h3>
+                                <p>Conversion-optimized landing page with SEO strategy that tripled organic leads in 90
+                                    days.</p>
+                                <div class="portfolio-tags">
+                                    <span class="ptag">Web Design</span><span class="ptag">SEO</span><span
+                                        class="ptag">Branding</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card reveal reveal-delay-1">
+                            <div class="portfolio-thumb">
+                                <div class="portfolio-thumb-inner"
+                                    style="background:linear-gradient(135deg,#3a1c71,#d76d77)" aria-hidden="true">FASH
+                                </div>
+                                <div class="portfolio-overlay" aria-hidden="true">
+                                    <a class="btn btn-primary" onclick="navigate('contact')">View Case Study ↗</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>StyleBoutique — Fashion Brand Identity</h3>
+                                <p>Complete brand identity system: logo, typography, color palette, packaging, and
+                                    digital guidelines.</p>
+                                <div class="portfolio-tags">
+                                    <span class="ptag">Branding</span><span class="ptag">Identity</span><span
+                                        class="ptag">Print</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card reveal">
+                            <div class="portfolio-thumb">
+                                <div class="portfolio-thumb-inner"
+                                    style="background:linear-gradient(135deg,#0a3d62,#b8f04a,#0a3d62)"
+                                    aria-hidden="true">MKT</div>
+                                <div class="portfolio-overlay" aria-hidden="true">
+                                    <a class="btn btn-primary" onclick="navigate('contact')">View Case Study ↗</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>RealtyPro — Google Ads Campaign</h3>
+                                <p>Performance marketing campaign generating 400+ qualified leads per month at 3.2x
+                                    ROAS.</p>
+                                <div class="portfolio-tags">
+                                    <span class="ptag">Google Ads</span><span class="ptag">PPC</span><span
+                                        class="ptag">Analytics</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="portfolio-card reveal reveal-delay-1">
+                            <div class="portfolio-thumb">
+                                <div class="portfolio-thumb-inner"
+                                    style="background:linear-gradient(135deg,#16213e,#e17055)" aria-hidden="true">REST
+                                </div>
+                                <div class="portfolio-overlay" aria-hidden="true">
+                                    <a class="btn btn-primary" onclick="navigate('contact')">View Case Study ↗</a>
+                                </div>
+                            </div>
+                            <div class="portfolio-info">
+                                <h3>Savour — Restaurant Booking App</h3>
+                                <p>Mobile-first reservation platform with real-time table management and push
+                                    notifications.</p>
+                                <div class="portfolio-tags">
+                                    <span class="ptag">React Native</span><span class="ptag">Firebase</span><span
+                                        class="ptag">UX</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section-sm" aria-label="Portfolio CTA">
+                <div class="container">
+                    <div class="cta-banner reveal">
+                        <h2>Like what you see? Let's build yours.</h2>
+                        <a class="btn btn-white" onclick="navigate('contact')">Start a Project <span
+                                class="arrow">↗</span></a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ═══════════════════════════════
+     ABOUT PAGE
+═══════════════════════════════ -->
+        <div id="page-about" class="page" role="main">
+
+            <section class="about-split" aria-label="About NextWeb">
+                <div class="about-visual reveal">
+                    <div class="about-img-grid">
+
+                        <div class="about-img-item" aria-hidden="true">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                    
+                        <div class="about-img-item" aria-hidden="true">
+                            <i class="fa-solid fa-palette"></i>
+                        </div>
+                    
+                        <div class="about-img-item" aria-hidden="true">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+                    
+                        <div class="about-img-item"
+                            style="background:linear-gradient(135deg,rgba(9,132,227,0.12),rgba(9,132,227,0.02))"
+                            aria-hidden="true">
+                            <i class="fa-solid fa-chart-line"></i>
+                        </div>
+                    
+                    </div>
+                    <div class="about-float" aria-label="5 years of excellence">
+                        <div class="about-float-num">5+</div>
+                        <div class="about-float-text">Years of Excellence</div>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <div class="tag">Our Story</div>
+                    <h1>We Build Digital <span class="highlight">Experiences</span> That Matter</h1>
+                    <p>NextWeb was founded in Rawalpindi with a simple belief: every business deserves a world-class
+                        digital presence, regardless of size. We combine strategic thinking with technical mastery and
+                        design craft.</p>
+                    <p>From lean startups to established enterprises, we've partnered with 50+ clients across Pakistan
+                        and beyond — delivering websites, apps, and campaigns that drive measurable growth.</p>
+                        <div class="values-grid">
+
+                            <div class="value-card">
+                                <h4>
+                                    <span><i class="fa-solid fa-bullseye"></i></span>
+                                    Precision
+                                </h4>
+                                <p>Every pixel, every line of code is intentional and purposeful.</p>
+                            </div>
+                        
+                            <div class="value-card">
+                                <h4>
+                                    <span><i class="fa-solid fa-handshake"></i></span>
+                                    Partnership
+                                </h4>
+                                <p>We're not vendors — we're growth partners invested in your success.</p>
+                            </div>
+                        
+                            <div class="value-card">
+                                <h4>
+                                    <span><i class="fa-solid fa-bolt"></i></span>
+                                    Speed
+                                </h4>
+                                <p>Fast delivery without sacrificing quality. We respect your timeline.</p>
+                            </div>
+                        
+                            <div class="value-card">
+                                <h4>
+                                    <span><i class="fa-solid fa-chart-column"></i></span>
+                                    Results
+                                </h4>
+                                <p>Every decision is backed by data and measured against real outcomes.</p>
+                            </div>
+                        
+                        </div>
+                </div>
+            </section>
+
+            <div class="divider"></div>
+
+            <!-- Team -->
+            <section class="section" aria-label="Our team">
+                <div class="container">
+                    <div class="tag">The Team</div>
+                    <h2 class="section-title">Meet Our <span class="highlight">Experts</span></h2>
+                    <div class="team-grid">
+                        <div class="team-card reveal">
+                            <div class="team-avatar" style="background:var(--green)" aria-hidden="true">AA</div>
+                            <h3>Abdullah Alvi</h3>
+                            <div class="role">React Developer and UI/UX</div>
+                            <p class="bio">1+ years crafting digital brands. Expert in UI/UX strategy and visual systems
+                                that convert.</p>
+                        </div>
+                        <div class="team-card reveal reveal-delay-1">
+                            <div class="team-avatar" style="background:var(--purple)" aria-hidden="true">AM</div>
+                            <h3>Abdul Manan</h3>
+                            <div class="role">Founder and Lead</div>
+                            <p class="bio">Founder and Lead Engineer driving product development with expertise in React, Next.js, and scalable cloud infrastructure.</p>
+                        </div>
+                        <div class="team-card reveal reveal-delay-2">
+                            <div class="team-avatar" style="background:var(--blue)" aria-hidden="true">SI</div>
+                            <h3>Sahil Ijaz</h3>
+                            <div class="role">Backend Specialist</div>
+                            <p class="bio">Backend-focused developer with a data-driven approach to building scalable systems and optimizing performance.</p>
+                        </div>
+                        
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tech Stack -->
+            <section class="section" style="padding-top:0" aria-label="Technology stack">
+                <div class="container">
+                    <div class="tag">Tech Stack</div>
+                    <h2 class="section-title">Tools We <span class="highlight">Master</span></h2>
+                    <div class="tech-stack">
+                        <div class="tech-badge">React</div>
+                        <div class="tech-badge">Next.js</div>
+                        <div class="tech-badge">TypeScript</div>
+                        <div class="tech-badge">Node.js</div>
+                        <div class="tech-badge">Tailwind CSS</div>
+                        <div class="tech-badge">Figma</div>
+                        <div class="tech-badge">Framer Motion</div>
+                        <div class="tech-badge">PostgreSQL</div>
+                        <div class="tech-badge">MongoDB</div>
+                        <div class="tech-badge">AWS</div>
+                        <div class="tech-badge">Vercel</div>
+                        <div class="tech-badge">Stripe</div>
+                        <div class="tech-badge">Sanity CMS</div>
+                        <div class="tech-badge">WordPress</div>
+                        <div class="tech-badge">Google Ads</div>
+                        <div class="tech-badge">Meta Business</div>
+                        <div class="tech-badge">Semrush</div>
+                        <div class="tech-badge">GA4</div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <!-- ═══════════════════════════════
+     CONTACT PAGE
+═══════════════════════════════ -->
+        <div id="page-contact" class="page" role="main">
+
+            <section class="contact-split" aria-label="Contact NextWeb">
+                <div class="contact-info">
+                    <div class="tag">Get In Touch</div>
+                    <h1>Let's Build Something <span class="highlight">Great</span> Together</h1>
+                    <p>Whether you have a fully fleshed idea or just a rough concept — we're here to listen, advise, and
+                        execute.</p>
+                        <div class="contact-methods">
+
+                            <div class="contact-method">
+                                <div class="method-icon" aria-hidden="true">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <div class="method-label">Email</div>
+                                    <div class="method-value">nextweb.solutions.pk@gmail.com</div>
+                                </div>
+                            </div>
+                        
+                            <div class="contact-method">
+                                <div class="method-icon" aria-hidden="true">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div>
+                                    <div class="method-label">Phone / WhatsApp</div>
+                                    <div class="method-value">+92 309 7553991</div>
+                                </div>
+                            </div>
+                        
+                            <div class="contact-method">
+                                <div class="method-icon" aria-hidden="true">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div>
+                                    <div class="method-label">Location</div>
+                                    <div class="method-value">Remote Job , Pakistan</div>
+                                </div>
+                            </div>
+                        
+                            <div class="contact-method">
+                                <div class="method-icon" aria-hidden="true">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div>
+                                    <div class="method-label">Working Hours</div>
+                                    <div class="method-value">Mon – Fri, 9:00 AM – 6:00 PM PKT</div>
+                                </div>
+                            </div>
+                        
+                        </div>
+                    <div class="footer-socials" style="margin-top:0">
+                        <a class="social-btn" href="#" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a class="social-btn" href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a class="social-btn" href="#" aria-label="Twitter/X">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a class="social-btn" href="#" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form reveal" role="form" aria-label="Contact form">
+                    <h2 class="form-title">Start Your Project</h2>
+                    <p class="form-subtitle">Fill in the details and we'll get back to you within 24 hours.</p>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label class="form-label" for="firstName">First Name *</label>
+                            <input class="form-input" id="firstName" type="text" placeholder="Ahmed" required
+                                aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="lastName">Last Name *</label>
+                            <input class="form-input" id="lastName" type="text" placeholder="Hassan" required
+                                aria-required="true">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="email">Email Address *</label>
+                        <input class="form-input" id="email" type="email" placeholder="ahmed@company.com" required
+                            aria-required="true">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="phone">Phone / WhatsApp</label>
+                        <input class="form-input" id="phone" type="tel" placeholder="+92 300 0000000">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="service">Service Needed *</label>
+                        <select class="form-select" id="service" required aria-required="true">
+                            <option value="" disabled selected>Select a service...</option>
+                            <option>Web Design & Development</option>
+                            <option>E-Commerce Platform</option>
+                            <option>SEO & PPC Campaign</option>
+                            <option>Social Media Management</option>
+                            <option>Branding & Identity</option>
+                            <option>Marketing Consulting</option>
+                            <option>Full Digital Package</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="budget">Budget Range</label>
+                        <select class="form-select" id="budget">
+                            <option value="" disabled selected>Select your budget...</option>
+                            <option>Under $500</option>
+                            <option>$500 – $1,500</option>
+                            <option>$1,500 – $5,000</option>
+                            <option>$5,000 – $15,000</option>
+                            <option>$15,000+</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="message">Project Details *</label>
+                        <textarea class="form-textarea" id="message"
+                            placeholder="Tell us about your project, goals, timeline, and anything else you'd like us to know..."
+                            required aria-required="true"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-check">
+                            <input type="checkbox" required aria-required="true">
+                            I agree to the Privacy Policy and Terms of Service.
+                        </label>
+                    </div>
+                    <button class="btn btn-primary" style="width:100%;justify-content:center;font-size:1rem"
+                        onclick="submitForm(event)" type="button">
+                        Send Message <span class="arrow">↗</span>
+                    </button>
+                    <div class="success-msg" id="successMsg" role="alert">
+                        ✓ Message sent successfully! We'll get back to you within 24 hours.
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ═══════════════════════════════
+     FOOTER
+═══════════════════════════════ -->
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="nav-logo" style="cursor:default">
+                        <span class="nav-logo-main">NEXT<span style="color:var(--green)">WEB</span></span>
+                        <span class="nav-logo-sub">Software House</span>
+                    </div>
+                    <p>Premium digital solutions for businesses that want to stand out, scale up, and stay ahead.</p>
+                    <div class="footer-socials" style="margin-top:0">
+                        <a class="social-btn" href="#" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a class="social-btn" href="#" aria-label="Instagram">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a class="social-btn" href="#" aria-label="Twitter/X">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a class="social-btn" href="#" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <div class="footer-links">
+                        <a class="footer-link" onclick="navigate('services')">Web Design</a>
+                        <a class="footer-link" onclick="navigate('services')">Development</a>
+                        <a class="footer-link" onclick="navigate('services')">SEO & PPC</a>
+                        <a class="footer-link" onclick="navigate('services')">Social Media</a>
+                        <a class="footer-link" onclick="navigate('services')">Branding</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <div class="footer-links">
+                        <a class="footer-link" onclick="navigate('about')">About Us</a>
+                        <a class="footer-link" onclick="navigate('portfolio')">Portfolio</a>
+                        <a class="footer-link" onclick="navigate('about')">Our Team</a>
+                        <a class="footer-link" onclick="navigate('contact')">Careers</a>
+                        <a class="footer-link" onclick="navigate('contact')">Blog</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <div class="footer-links">
+                        <a class="footer-link">nextwe.solutions.pk@gmail.com</a>
+                        <a class="footer-link">+92 309 7553991</a>
+                        <a class="footer-link">Remote job , Pakistan</a>
+                        <a class="footer-link" onclick="navigate('contact')"
+                            style="color:var(--green);margin-top:8px">Start a Project ↗</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 NextWeb Software House. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a class="footer-bottom-link" href="#">Privacy Policy</a>
+                    <a class="footer-bottom-link" href="#">Terms of Service</a>
+                    <a class="footer-bottom-link" href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
